@@ -2,11 +2,11 @@
 
 仿 Reasonix Studio 2.60.0「设置 → 对话显示」的 DSH 0.3.0-rc.3 客户端插件（宿主接口兼容 rc.2）。设置页位于 **设置 → 对话显示**（需重启 DSH 加载插件）。
 
-版本 0.1.0 · MIT License
+版本 0.1.1 · MIT License
 
 [![powered by dsh](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
 [![作者 oldHan2423](https://img.shields.io/badge/author-oldHan2423-4D6BFE?style=flat-square&logo=github&logoColor=white)](https://github.com/oldHan2423)
-[![version 0.1.0](https://img.shields.io/badge/version-0.1.0-3B82F6?style=flat-square)](https://github.com/oldHan2423/dsh-conversation-display)
+[![version 0.1.1](https://img.shields.io/badge/version-0.1.1-3B82F6?style=flat-square)](https://github.com/oldHan2423/dsh-conversation-display)
 [![license MIT](https://img.shields.io/badge/license-MIT-3DDC97?style=flat-square)](LICENSE)
 [![dsh >=0.3.0-rc.1](https://img.shields.io/badge/dsh-%3E%3D0.3.0--rc.1-8B5CF6?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 [![node >=22](https://img.shields.io/badge/node-%3E%3D22-5FA04E?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)

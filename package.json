@@ -1,6 +1,6 @@
 {
   "name": "dsh-conversation-display",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reasonix Studio 风格的「对话显示」管理插件：折叠中间过程、会话折叠、思考预览及显示开关。",
   "type": "module",
   "main": "./index.js",
