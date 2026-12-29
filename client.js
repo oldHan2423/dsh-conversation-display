@@ -155,6 +155,8 @@ window.__ModuleLoader__.load({
       // 长输出：只限制终端输出区的预览高度；文件改动、读取、搜索与代码等其他工具卡片不受影响。
       'html[data-dcd-output="folded"] [data-inspect-scope] [data-terminal] [data-terminal-output]{max-height:6rem;overflow-y:auto}',
       'html[data-dcd-output="open"] [data-inspect-scope] [data-terminal] [data-terminal-output]{max-height:none}',
+      // 吸顶折叠会改变内容高度：禁用浏览器滚动锚定，避免它自动改写 scrollTop 造成“失顶→解除→恢复→再贴顶”的振荡。
+      'html[data-dcd-sticky-prompt="on"] [data-conversation-scroll]{overflow-anchor:none}',
       // 发送消息吸顶：最近一条用户消息（含补充消息）向上滚动时最多到会话滚动区顶部右侧，后续内容继续在窗口内滚动。
       'html[data-dcd-sticky-prompt="on"] [data-conversation-scroll] :is([data-chat-flow-kind="user"], [data-chat-flow-kind="steering"]):not(:has(~ :is([data-chat-flow-kind="user"], [data-chat-flow-kind="steering"]))){position:sticky;top:0;z-index:8}',
       // 只有消息真正贴到滚动区顶部（脚本标记 data-dcd-prompt-stuck）时才铺背景并加内边距；未吸顶保持原样。任何消息贴顶都要铺，避免下方文字透出重叠。
